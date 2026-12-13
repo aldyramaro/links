@@ -167,6 +167,7 @@ Coleção categorizada de links úteis para corte a laser, design, eletrônica, 
 - [Google Studio](https://aistudio.google.com/prompts/new_chat)
 - [Muitas ias no mesmo chat](https://arena.ai/)
 - [Llmafile](https://docs.mozilla.ai/llamafile/getting-started/pre-built-llamafiles)
+- [Descrever imagens](https://describeimage.ai/pt)
 
  
 ### 🔍 Detectores de IA
