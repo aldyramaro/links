@@ -168,7 +168,7 @@ Coleção categorizada de links úteis para corte a laser, design, eletrônica, 
 - [Muitas ias no mesmo chat](https://arena.ai/)
 - [Llmafile](https://docs.mozilla.ai/llamafile/getting-started/pre-built-llamafiles)
 - [Descrever imagens](https://describeimage.ai/pt)
-
+- [Imagem par stl](https://huggingface.co/spaces/tencent/Hunyuan3D-2.1)
  
 ### 🔍 Detectores de IA
 - [ZeroGPT](https://www.zerogpt.com/pt)
